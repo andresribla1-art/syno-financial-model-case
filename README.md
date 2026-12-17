@@ -2,6 +2,9 @@
 
 University project case from the Entrepreneurship and Innovation Management course at THI Ingolstadt. Team business plan, 62 pages, grade 1.7. My role was Financial Chief.
 
+
+![SYNO financial model structure](docs/syno-model-structure.svg)
+
 This repository documents my part of the work. It does not publish the team document.
 
 ## The question
