@@ -4,7 +4,15 @@ SYNO was a university project in the Entrepreneurship and Innovation Management 
 
 I do not publish the team document here. This page explains only my part.
 
-![SYNO financial model structure](docs/syno-model-structure.svg)
+| Part of the model | What it answered |
+|---|---|
+| Income, month by month | How much we sell in the first 36 months |
+| Fixed and variable costs | Technology, marketing and people costs |
+| Cash flow | In which months we need money |
+| Capital needed | How much money to start |
+| Numbers per customer | Cost to get a customer, value per customer, margin |
+| KPI for Power BI | How to show the finance numbers |
+| Assumptions appendix | Where every number came from |
 
 ## What SYNO was
 
