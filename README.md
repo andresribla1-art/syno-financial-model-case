@@ -1,34 +1,33 @@
-# SYNO Financial Model Case
+# SYNO Financial Model
 
-University project case from the Entrepreneurship and Innovation Management course at THI Ingolstadt. Team business plan, 62 pages, grade 1.7. My role was Financial Chief.
+SYNO was a university project in the Entrepreneurship and Innovation Management course at THI Ingolstadt. We worked in a team and wrote a business plan of 62 pages. We got a 1.7. My part was the finance part. I was the Financial Chief of the team.
 
+I do not publish the team document here. This page explains only my part.
 
 ![SYNO financial model structure](docs/syno-model-structure.svg)
 
-This repository documents my part of the work. It does not publish the team document.
+## What SYNO was
 
-## The question
+The idea was a service with automated systems for the operations of small and medium companies in Germany, Austria and Switzerland. My question was the money question: how much would we need to sell, at what price, and with what costs, so the business could work in the first 36 months?
 
-SYNO was a concept for automated operational systems for small and medium companies in the DACH region. The financial question was simple: what would the business need to sell, at what price and with what cost structure, to be viable over 36 months?
+## What I did
 
-## What I built
+I built a financial model for 36 months, month by month. In the model I had the income, the costs and the cash. With that I could see in which months we needed money and how much capital we needed to start.
 
-- A 36-month financial model covering revenue mix, cash flow and capital requirements.
-- Unit economics tracking: margins, customer acquisition cost and lifetime value.
-- KPI definitions for financial performance, designed for Power BI reporting.
-- Budget structure for fixed and variable costs across technology, marketing and people.
-- Financial assumptions documented in an appendix, so every projection could be traced back to its inputs.
+I also worked with the numbers per customer. How much it costs to get one customer, how much one customer leaves in total, and what margin stays after the direct costs. For a new business this is important, because if getting a customer costs more than what the customer pays, the business does not work.
 
-## Method
+I defined the KPI for the finance part and thought about how to show them in Power BI. And I separated the costs in fixed and variable costs: technology, marketing and people. Fixed costs are there every month. Variable costs grow when we sell more. That difference changes the result a lot.
 
-Start from pricing and customer assumptions, build monthly revenue and cost lines, then test whether cash flow survives the ramp-up period. Where an assumption had no market evidence, it stayed labelled as an assumption. That discipline matters more than the final number.
+All the assumptions are in an appendix of the plan. If someone wants to check a number in the model, they can go back and see where it came from.
 
-## Honest limits
+## How I worked
 
-This was an academic business plan. Projections were course work, not validated market results, and no customers bought the product. The value I claim is the modelling method, the KPI structure and the assumption discipline, not the projected revenue.
+I started with the price and with how many customers we could get. Then I built the income and the costs month by month. After that I checked the cash in the first months, because a business can sell and still have no cash to pay.
 
-## What it shows about my work
+When I had no real data for an assumption, I wrote it as an assumption. I did not present it as a fact.
 
-Business operations and data: turning an operating concept into numbers that can be checked, challenged and improved.
+## About this project
 
-Felix Rios · M.A. Global Business candidate, THI Ingolstadt · https://www.linkedin.com/in/frios05
+It was a university project. The numbers are from our plan, not from real sales. No customer bought the product. What I can show with this project is how I build a model, how I order the costs and how I document the assumptions so another person can check them.
+
+Felix Rios, M.A. Global Business at THI Ingolstadt. https://www.linkedin.com/in/frios05
